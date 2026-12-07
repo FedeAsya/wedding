@@ -263,8 +263,8 @@ main { position: relative; z-index: 1; overflow-x: clip; }
 .p-dancing { --x: 384; --y: 6; --w: 140; --z: 2; }
 /* the mountain range starts at the very left edge of the screen and runs on under the photo */
 .p2-mtn { --z: 3; left: calc(50cqw - 50vw); width: min(calc(50vw - 50cqw + 96cqw), 140cqw); top: auto; bottom: calc(-40 / 330 * 100%); }
-/* one long cornflower grows up along the dancing photo and into the picture */
-.p2-flower { --x: 305; --y: 30; --w: 97; --z: 6; --r: 0; }
+/* one long cornflower beside the dancing photo; only its bud, on a side stem, reaches into the picture (Ana, 7 Dec 2026) */
+.p2-flower { --x: 309.5; --y: 30; --w: 105.6; --z: 6; --r: 0; }
 
 /* --- some plain paper between the pages; only a page's own embroidery may run into it --- */
 .page + .page { margin-top: 0; }
@@ -505,7 +505,7 @@ body, body * { font-style: normal !important; }
 
   .p-dancing img { aspect-ratio: 570 / 884; object-fit: cover; object-position: top; }
   .p-dancing { --x: 104; --y: 262; --w: 186; }
-  .p2-flower { --x: 23; --y: 246; --w: 100; }
+  .p2-flower { --x: 27.7; --y: 246; --w: 108.8; }
 
   .p-canyon  { --x: 18; --y: 8; --w: 264; }
   .soon { top: calc(226 / 560 * 100%); }
@@ -555,7 +555,7 @@ html { scroll-snap-type: y mandatory; }
 }
 @media (max-width: 720px) and (max-height: 700px) {   /* short phones: a smaller photo leaves the letter readable */
   .p-dancing { --x: 126; --y: 300; --w: 164; }
-  .p2-flower { --x: 45; --y: 284; --w: 100; }
+  .p2-flower { --x: 49.7; --y: 284; --w: 108.8; }
 }
 
 /* round 66 (Ana): the venue name is a link to its website, but looks exactly like the words around it */
